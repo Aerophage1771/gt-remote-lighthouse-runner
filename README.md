@@ -1,5 +1,14 @@
 # GT Remote Lighthouse Runner
 
+**Purpose:** Record what this harness did; it is no longer used.
+**Audience:** Germaine and coding agents.
+**Status:** historical
+**Source of truth:** no; kept for reference
+**Last reviewed:** 2026-12-05
+**Related docs:** [Codebase map](./docs/codebase/ARCHITECTURE.md)
+
+> Retired. The Remote Lighthouse release gate last ran on August 1, 2026, and the website it measured moved off Netlify in October 2026. Nothing has used this harness since; only dependency updates have run. Business_Planner's workspace records list it for consolidation. The local folder moved to `~/Code/_archive/projects/` on December 5, 2026.
+
 This public repository contains only the generic release-performance harness. It contains no student records, course source, private application code, or credentials.
 
 The workflow provides two remote tiers:
